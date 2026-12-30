@@ -6,7 +6,7 @@ A simple, self-contained updater script for automatically installing and updatin
 
 ---
 
-## ✨ Features
+## Features
 
 * **Automatic Version Check:** Compares the local installed version of Firefox with the latest official release.
 * **Seamless Update:** Replaces the core Firefox program files while safely preserving your existing user profile data.
@@ -16,7 +16,7 @@ A simple, self-contained updater script for automatically installing and updatin
 
 ---
 
-## 🚀 Usage & Script Versions
+## Usage & Script Versions
 
 This project provides two separate scripts to maximize compatibility and performance on Windows:
 
@@ -31,13 +31,13 @@ This project provides two separate scripts to maximize compatibility and perform
 
 ---
 
-## 🛠️ License and Dependencies
+## License and Dependencies
 
 This repository is licensed under the **MIT License**.  
 The included third-party binaries retain their original licenses; see [`DEPENDENCIES.md`](./DEPENDENCIES.md) for details.
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **[SeriousHoax](https://github.com/SeriousHoax)**
